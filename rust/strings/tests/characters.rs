@@ -30,8 +30,6 @@ fn a_linker_joins_two_consonants() {
 
 #[test]
 fn all_unicode_17_conjunct_linkers_join_consonants() {
-    // DerivedCoreProperties-17.0.0.txt, Indic_Conjunct_Break=Linker.
-    // Each pair uses consonants from the same script as its linker.
     for (first, linker, last) in [
         ('क', '\u{094d}', 'ष'), ('ক', '\u{09cd}', 'ষ'), ('ક', '\u{0acd}', 'ષ'),
         ('କ', '\u{0b4d}', 'ଷ'), ('క', '\u{0c4d}', 'ష'), ('ക', '\u{0d4d}', 'ഷ'),
