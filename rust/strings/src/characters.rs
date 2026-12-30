@@ -147,7 +147,6 @@ const fn is_flag(c: char) -> bool {
 }
 
 fn is_linker(c: char) -> bool {
-    // Unicode 17.0.0, DerivedCoreProperties.txt: Indic_Conjunct_Break=Linker.
     matches!(c,
         '\u{94d}' | '\u{9cd}' | '\u{acd}' | '\u{b4d}' | '\u{c4d}' | '\u{d4d}' |
         '\u{1039}' | '\u{17d2}' | '\u{1a60}' | '\u{1b44}' | '\u{1bab}' | '\u{a9c0}' |
