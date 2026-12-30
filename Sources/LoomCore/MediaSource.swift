@@ -69,6 +69,16 @@ public struct LoomMediaSource: Equatable {
     }
 }
 
+public extension LoomMediaSource {
+    var controlsPlayback: Bool {
+        isData || loop || once || still || last || !playing || !autoplay || from != nil || to != nil || replay != nil || !frameTriggers.isEmpty
+    }
+
+    var repeats: Bool { loop || !(isData || once || last || !autoplay || from != nil || to != nil || replay != nil) }
+
+    var waits: Bool { still || last || (!autoplay && replay == nil) }
+}
+
 public enum LoomMediaPlaybackEvent {
     public static func ended(frame: Int) -> Value {
         .record(["event": .string("end"), "frame": .int(frame)])
